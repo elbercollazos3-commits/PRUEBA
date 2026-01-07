@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
+  <rect width="100%" height="100%" fill="#0f172a" />
+  <g transform="translate(24,24)">
+    <text x="0" y="28" font-family="Arial" font-size="22" fill="#fff">VidaQuest — Dashboard</text>
+    <rect x="0" y="48" width="760" height="120" rx="10" fill="#111827" />
+    <text x="16" y="84" font-family="Arial" font-size="16" fill="#9ca3af">XP/Nivel</text>
+    <rect x="16" y="96" width="720" height="22" rx="8" fill="#0ea5a9" />
+
+    <g transform="translate(0,192)">
+      <rect x="0" y="0" width="360" height="360" rx="10" fill="#0b1220" />
+      <text x="20" y="28" font-family="Arial" font-size="18" fill="#fff">Misiones del día</text>
+      <rect x="20" y="52" width="320" height="64" rx="8" fill="#071127" />
+      <text x="36" y="92" font-family="Arial" font-size="14" fill="#cbd5e1">[ ] Terminar informe — 45m — XP 120</text>
+    </g>
+
+    <g transform="translate(400,192)">
+      <rect x="0" y="0" width="360" height="360" rx="10" fill="#0b1220" />
+      <text x="20" y="28" font-family="Arial" font-size="18" fill="#fff">Timer (Pomodoro)</text>
+      <circle cx="180" cy="160" r="80" fill="#061125" />
+      <text x="150" y="168" font-family="Arial" font-size="28" fill="#7dd3fc">25:00</text>
+      <rect x="120" y="260" width="120" height="36" rx="8" fill="#06b6d4" />
+      <text x="150" y="286" font-family="Arial" font-size="14" fill="#022" text-anchor="middle">Iniciar</text>
+    </g>
+  </g>
+</svg>

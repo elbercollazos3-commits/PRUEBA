@@ -1,0 +1,79 @@
+@startuml
+' ER diagram para VidaQuest (simplificado)
+entity users {
+  *id : UUID
+  --
+  name : string
+  email : string
+  prefs_json : text
+}
+
+entity tasks {
+  *id : UUID
+  user_id : UUID
+  title : string
+  description : text
+  priority : int
+  estimated_minutes : int
+  status : string
+  xp_base : int
+  due_date : datetime
+  eisenhower_quadrant : int
+}
+
+entity habits {
+  *id : UUID
+  user_id : UUID
+  title : string
+  cadence : string
+  streak : int
+  last_completed : date
+  xp_per_occurrence : int
+}
+
+entity sessions {
+  *id : UUID
+  task_id : UUID
+  user_id : UUID
+  start_at : datetime
+  end_at : datetime
+  type : string
+  xp_gained : int
+}
+
+entity achievements {
+  *id : UUID
+  user_id : UUID
+  key : string
+  unlocked_at : datetime
+  meta_json : text
+}
+
+entity avatar {
+  *id : UUID
+  user_id : UUID
+  parts_json : text
+  cosmetics_owned : text
+}
+
+entity reminders {
+  *id : UUID
+  owner_type : string
+  owner_id : UUID
+  cron_like : string
+  channel : string
+  enabled : boolean
+}
+
+' Relaciones
+users ||--o{ tasks : owns
+users ||--o{ habits : owns
+users ||--o{ sessions : owns
+users ||--o{ achievements : owns
+users ||--o{ avatar : owns
+
+tasks ||--o{ sessions : has
+habits ||--o{ reminders : has
+tasks ||--o{ reminders : has
+
+@enduml
