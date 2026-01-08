@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">LifeQuest</string>
+    <string name="title_activity_main">LifeQuest</string>
+    
+    <!-- Navigation -->
+    <string name="navigation_dashboard">Dashboard</string>
+    <string name="navigation_tasks">Tareas</string>
+    <string name="navigation_habits">Hábitos</string>
+    <string name="navigation_store">Tienda</string>
+    <string name="navigation_profile">Perfil</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Tu Aventura Comienza</string>
+    <string name="dashboard_subtitle">Completa misiones y mejora tu avatar</string>
+    <string name="dashboard_level">Nivel</string>
+    <string name="dashboard_xp">XP</string>
+    <string name="dashboard_streak">Racha</string>
+    <string name="dashboard_tasks_completed">Tareas Completadas</string>
+    
+    <!-- Tasks -->
+    <string name="tasks_title">Misiones</string>
+    <string name="tasks_add">Agregar Misión</string>
+    <string name="tasks_priority_high">Alta</string>
+    <string name="tasks_priority_medium">Media</string>
+    <string name="tasks_priority_low">Baja</string>
+    <string name="tasks_urgency_important">Importante</string>
+    <string name="tasks_urgency_not_important">No Importante</string>
+    
+    <!-- Habits -->
+    <string name="habits_title">Hábitos</string>
+    <string name="habits_add">Agregar Hábito</string>
+    <string name="habits_current_streak">Racha Actual</string>
+    <string name="habits_longest_streak">Mejor Racha</string>
+    
+    <!-- Store -->
+    <string name="store_title">Tienda de Recompensas</string>
+    <string name="store_coins">Monedas</string>
+    <string name="store_buy">Comprar</string>
+    <string name="store_owned">Adquirido</string>
+    
+    <!-- Profile -->
+    <string name="profile_title">Perfil</string>
+    <string name="profile_avatar">Avatar</string>
+    <string name="profile_customize">Personalizar</string>
+    <string name="profile_level">Nivel</string>
+    
+    <!-- Common -->
+    <string name="common_save">Guardar</string>
+    <string name="common_cancel">Cancelar</string>
+    <string name="common_delete">Eliminar</string>
+    <string name="common_edit">Editar</string>
+    <string name="common_complete">Completar</string>
+    <string name="common_completed">Completado</string>
+</resources>
